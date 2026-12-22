@@ -165,7 +165,7 @@ const styles = StyleSheet.create({
     aspectRatio: 1,
   },
   center: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     alignItems: "center",
     justifyContent: "center",
   },
